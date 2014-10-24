@@ -1,3 +1,5 @@
-A brief overview of how Omaha works is provided here: http://omaha.googlecode.com/svn/wiki/OmahaOverview.html
+Welcome to the Omaha wiki.
 
-The document describes the rationale of the project, some of the high level requirements, and the high level design.
+Most of the docs can be found on the [Google's Omaha project wiki](https://code.google.com/p/omaha/w/list).
+
+However, [[here|Developer Setup Guide]] is more precise build instructions for this fork of Omaha.
