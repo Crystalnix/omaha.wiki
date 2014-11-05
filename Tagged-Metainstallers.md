@@ -15,6 +15,12 @@ Below is an example tag to install My App per-user in English.
 
     appguid={C38B7539-CD23-4954-BDC8-FCE21B2543AE}&appname=My%20App&needsadmin=False&lang=en
 
+Here are some examples of possible arguments:
+
+- `needsadmin=True` (or `needsadmin=False`) tells Omaha to install application per-machine (or per-user)
+- `usagestats=1` tells Omaha the user has agreed to provide usage stats, crashreports etc.
+- `channel=dev` tells Omaha to use "dev" channel for app updates ("dev" is just the string name of the channel, this channel should also be defined on the server)
+
 Now you are ready to tag the metainstaller. `ApplyTag.exe` shows the syntax. An example is below.
 
     ApplyTag.exe GoogleUpdateSetup.exe MyAppSetup.exe "appguid={C38B7539-CD23-4954-BDC8-FCE21B2543AE}&appname=My%20App&needsadmin=False&lang=en"
