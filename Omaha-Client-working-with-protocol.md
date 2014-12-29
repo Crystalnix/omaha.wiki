@@ -44,3 +44,12 @@ Defines optional step which will be performed after successfull installation. Ef
   - `exitsilentlyonlaunchcmd`
 
 In addition, the application installer might set the `InstallerSuccessLaunchCmdLine` value under `{Update}/ClientState/{GUID}` registry path. This value is also used as command to run after successful installation. However, if `run` attribute is presented in `<action event="postinstall"... />` tag it will have priority over registry value so the registry value will be ignored in that case.
+
+## Installer data elements
+There is [[data element|https://code.google.com/p/omaha/wiki/ServerProtocol#data_Element]] defined in protocol which allows to pass additional data to application installer.  
+At this moment the client only supports elements with `install` name, there's no support of `untrusted` elements.  
+The index of the install data element can be provided via metainstaller's tag.
+
+When the client receives installer data corresponding to requested index, it stores it into temporary file. After that the client invokes the application installer binary with necessary arguments and passes the temporary filename with `/installerdata` argument, like this:
+
+    application_installer.exe /installerdata=path_to_temp_file.tmp
