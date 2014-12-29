@@ -20,6 +20,7 @@ Here are some examples of possible arguments:
 - `needsadmin=True` (or `needsadmin=False`) tells Omaha to install application per-machine (or per-user)
 - `usagestats=1` tells Omaha the user has agreed to provide usage stats, crashreports etc.
 - `channel=dev` tells Omaha to use "dev" channel for app updates ("dev" is just the string name of the channel, this channel should also be defined on the server)
+- `installdataindex=somedata` tells Omaha to request installer data with `somedata` index from the server 
 
 Now you are ready to tag the metainstaller. `ApplyTag.exe` shows the syntax. An example is below.
 
