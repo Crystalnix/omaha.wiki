@@ -1,8 +1,8 @@
 If Omaha is already installed on user's machine, Omaha OneClick plugin allows users to install new applications without downloading tagged metainstallers. In short, the plugin launches Omaha, which is already installed, and passes the tag (the one which tagged metainstaller contains) within command line arguments. In this case, when user clicks link/button on the webpage, the actual installation process will be started instead of metainstaller downloading process.
 
 To be able to use Omaha OneClick plugin on your server's webpage, the following changes are required:
-- Update `kSiteLockPatternStrings` constant array in `base\constants.h` file to contain pattern matches your webpage domain
-- Set `kGoopdateServer` constant in `base\const_addresses.h` file to your webpage domain
+- Update `kSiteLockPatternStrings` constant array in `base\constants.h` file to contain pattern matches your webpage (where OneClick plugin is working) domain
+- (optional) Change `kGoopdateServer` constant in `base\const_addresses.h` file to identify your company. Using your company domain is the common practice.
 - Make sure all the constants inside the `omaha` JavaScript object (see below) have the same values as defined in respective Omaha source files
 
 Below is the sample code which illustrates how Omaha OneClick plugin can be used via JavaScript:
