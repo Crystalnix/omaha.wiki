@@ -2,6 +2,7 @@ If Omaha is already installed on user's machine, Omaha OneClick plugin allows us
 
 To be able to use Omaha OneClick plugin on your server's webpage, the following changes are required:
 - Update `kSiteLockPatternStrings` constant array in `base\constants.h` file to contain pattern matches your webpage (where OneClick plugin is working) domain
+  - Developers can use one additional pattern. It can be defined in `OneClickHostPattern` variable under `HKEY_LOCAL_MACHINE\Software\{OmahaCompanyName}\UpdateDev` registry path.
 - (optional) Change `kPluginDomain` constant in `base\const_addresses.h` file to identify your company. Using your company domain is the common practice.
 - Make sure all the constants inside the `omaha` JavaScript object (see below) have the same values as defined in respective Omaha source files
 
