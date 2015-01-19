@@ -2,7 +2,7 @@ If Omaha is already installed on user's machine, Omaha OneClick plugin allows us
 
 To be able to use Omaha OneClick plugin on your server's webpage, the following changes are required:
 - Update `kSiteLockPatternStrings` constant array in `base\constants.h` file to contain pattern matches your webpage (where OneClick plugin is working) domain
-- (optional) Change `kGoopdateServer` constant in `base\const_addresses.h` file to identify your company. Using your company domain is the common practice.
+- (optional) Change `kPluginDomain` constant in `base\const_addresses.h` file to identify your company. Using your company domain is the common practice.
 - Make sure all the constants inside the `omaha` JavaScript object (see below) have the same values as defined in respective Omaha source files
 
 Below is the sample code which illustrates how Omaha OneClick plugin can be used via JavaScript:
