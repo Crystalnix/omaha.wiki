@@ -15,12 +15,14 @@ var needsadmin = "prefers";
 var extraParameters = "&lang=en&usagestats=1";
 
 // create omaha object with necessary constants
-// make sure all the constants have the same values as defined in respective Omaha source files
+// make sure all the constants have the same values
+// as defined in respective Omaha source files
 var omaha = {};
 omaha.oneClickVersion = 9;         // defined in VERSION file
 omaha.domainName = "google";       // defined in main.scons
 omaha.oneClickMimeType =           // defined in base\const_config.h
-  "application/x-vnd." + omaha.domainName + ".oneclickctrl." + omaha.oneClickVersion;
+  "application/x-vnd." + omaha.domainName +
+  ".oneclickctrl." + omaha.oneClickVersion;
 omaha.companyName = "Google";      // defined in main.scons
 omaha.oneClickProgId =             // defined in plugins\update\config.cc
   omaha.companyName + ".OneClickCtrl." + omaha.oneClickVersion;
@@ -43,7 +45,9 @@ try {
   omaha.oneclickPlugin_ = createOneClickObject();
 } catch (e) {
   var mimeType = navigator.mimeTypes[omaha.oneClickMimeType];
-  mimeType && mimeType.enabledPlugin && (omaha.oneclickPlugin_ = createOneClickObject());
+  if (mimeType && mimeType.enabledPlugin) {
+    omaha.oneclickPlugin_ = createOneClickObject();
+  }
 }
 
 omaha.oneclickPlugin_ && (omaha.oneclick = {
@@ -56,7 +60,8 @@ omaha.oneclickPlugin_ && (omaha.oneclick = {
   },
   install: function(tag, successCallback, failureCallback) {
     try {
-      omaha.oneclickPlugin_.Install("/install " + tag, successCallback, failureCallback);
+      omaha.oneclickPlugin_.Install("/install " + tag,
+        successCallback, failureCallback);
     } catch (e) {
       var errorCode = 0;
       var errorMessage;
@@ -64,7 +69,8 @@ omaha.oneclickPlugin_ && (omaha.oneclick = {
         errorCode = e.number;
         if (!errorCode) {
           errorMessage = e.message ? e.message : e;
-          errorCode = parseInt(errorMessage, "0x" == errorMessage.substring(0, 2) ? 16 : 10);
+          errorCode = parseInt(errorMessage,
+            "0x" == errorMessage.substring(0, 2) ? 16 : 10);
         }
       } catch (e2) {}
 
