@@ -1,4 +1,4 @@
-[Overview][build_omaha]
+[Overview][home]
 
 [Features][build_omaha]
 
@@ -27,4 +27,6 @@
 * […...][build_omaha]
 * [Issue N][build_omaha]
 
-[build_omaha]: https://github.com/Crystalnix/omaha/wiki/not-prepared
+[build_omaha]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
+[omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
+[home]: https://github.com/Crystalnix/omaha/wiki/Home
