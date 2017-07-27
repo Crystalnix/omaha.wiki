@@ -2,21 +2,21 @@
 
 [Features][features]
 
-[Build Omaha client][dev_setup_guide]
+[1 Build Omaha client][dev_setup_guide]
 * [Prepare environment][dev_setup_guide]
 * [Hammer options][hammer_opt]
 
-[Prepare Application setup][null]
+[2 Prepare Application setup][null]
 * [Common application setup][null]
 * [ClickOnce application setup][null]
 
-[Add Application to Omaha server][omaha_srv]
+[3 Add Application to Omaha server][omaha_srv]
 
-[Customising Omaha client][customisation]
+[4 Customising Omaha client][customisation]
 * [Mandatory][customisation]
 * [Recommeded][customisation]
 
-[Install & Update application via Omaha client][metainstaller]
+[5 Install & Update application via Omaha client][metainstaller]
 * [Make tagged metainstallers][metainstaller]
 * [Install][metainstaller]
 * [Update][metainstaller]
