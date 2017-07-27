@@ -4,7 +4,6 @@
 
 [Build Omaha client][dev_setup_guide]
 * [Prepare environment][dev_setup_guide]
-* [Build][dev_setup_guide]
 * [Hammer options][hammer_opt]
 
 [Prepare Application setup][null]
