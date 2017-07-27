@@ -31,7 +31,7 @@
 [null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
 [home]: https://github.com/Crystalnix/omaha/wiki/Home
 [dev_setup_guide]: https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide
-[hammer_opt]: https://github.com/Crystalnix/omaha/wiki/Creating-release-build-of-Omaha
+[hammer_opt]: https://github.com/Crystalnix/omaha/wiki/HammerOptions
 [crash]: https://github.com/Crystalnix/omaha/wiki/Crash-reporting
 [metainstaller]: https://github.com/Crystalnix/omaha/wiki/Tagged-Metainstallers
 [features]: https://github.com/Crystalnix/omaha/wiki/Features
