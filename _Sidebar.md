@@ -1,32 +1,34 @@
 [Overview][home]
 
-[Features][build_omaha]
+[Features][null]
 
-[Build Omaha client][build_omaha]
-* [Prepare environment][build_omaha]
-* [Build][build_omaha]
+[Build Omaha client][dev_setup_guide]
+* [Prepare environment][dev_setup_guide]
+* [Build][dev_setup_guide]
 
-[Prepare Application setup][build_omaha]
-* [Common application setup][build_omaha]
-* [ClickOnce application setup][build_omaha]
+[Prepare Application setup][null]
+* [Common application setup][null]
+* [ClickOnce application setup][null]
 
 [Add Application to Omaha server][omaha_srv]
 
-[Customising Omaha client][build_omaha]
-* [File 1][build_omaha]
-* […...][build_omaha]
-* [File N][build_omaha]
+[Customising Omaha client][null]
+* [File 1][null]
+* […...][null]
+* [File N][null]
 
-[Install & Update application via Omaha client][build_omaha]
-* [Make tagged metainstallers][build_omaha]
-* [Install][build_omaha]
-* [Update][build_omaha]
+[Install & Update application via Omaha client][null]
+* [Make tagged metainstallers][null]
+* [Install][null]
+* [Update][null]
 
-[Troubleshooting][build_omaha]
-* [Issue 1][build_omaha]
-* […...][build_omaha]
-* [Issue N][build_omaha]
+[Troubleshooting][null]
+* [Issue 1][null]
+* […...][null]
+* [Issue N][null]
 
-[build_omaha]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
+
+[null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
 [home]: https://github.com/Crystalnix/omaha/wiki/Home
+[dev_setup_guide]: https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide
