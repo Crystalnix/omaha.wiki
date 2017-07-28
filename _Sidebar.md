@@ -14,7 +14,7 @@
 
 [**3 Add Application to Omaha server**][omaha_srv]
 
-[**4 Customising Omaha client**][customisation]
+[**4 Customizing Omaha client**][customisation]
 * [Mandatory][Mcustomisation]
 * [Recommeded][Rcustomisation]
 
