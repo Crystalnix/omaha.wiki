@@ -9,40 +9,143 @@ We are striving to make the code build with the latest Windows toolchain from Mi
 # Required Downloads/Tools #
 
 The following packages are required to build Omaha:
-  * A copy of the Omaha source code.  This can be done by cloning this repository.
-  * Microsoft Visual Studio 2015 Update 3. The free Visual Studion Community edition is sufficient to build.
-   * The Express Editions are not sufficient - they do not include ATL/MFC headers or libraries, which Omaha requires.
-  * ATL Server headers 
-   * Download [here](http://atlserver.codeplex.com). Omaha needs this library for regular expression support.
-  * Windows 10 SDK.
-   * Download Windows 10 SDK [here](https://dev.windows.com/en-us/downloads/windows-10-sdk).
-  * Microsoft .NET Framework 2.0
-   * This should be pre-installed on Windows Vista and Windows 7. This old version of SDK is needed for click-once compatibility with Windows XP systems.
-   * To verify, see if the file %WINDIR%\Microsoft.NET\Framework\v2.0.50727\csc.exe exists on your system.
-   * Download [here](https://www.microsoft.com/en-us/download/details.aspx?id=19988).
-  * The Windows Template Library (WTL)
-   * Download WTL [here](http://sourceforge.net/projects/wtl/).
-  * The Windows Install XML (WiX) Toolkit, version 3.0 or later.
-   * Download any of the v3 binaries packages [here](http://wix.sourceforge.net/).
-  * Python 2.4.x (Be sure to use **2.4**, newer versions currently break the build!)
-   * Download Python [here](http://www.python.org/download/releases/2.4.4/).  It can coexist with newer Python installs on a system.
-   * You'll also need the pywin32 (Python for Windows) extensions for Python 2.4.  It can be downloaded [here](http://sourceforge.net/projects/pywin32/files/pywin32/Build216/pywin32-216.win32-py2.4.exe/download).
-  * SCons 1.3.x (Be sure to use **1.3**, the 2.0 series is not backwards-compatible!)
-   * Download SCons [here](http://sourceforge.net/projects/scons/files/scons/1.3.1/).
-  * Google Software Construction Toolkit
-   * Get the SCT source [here](http://code.google.com/p/swtoolkit/), either via direct download or via SVN checkout.
-  * The GO programming language
-   * Download [here](https://golang.org/dl/) 
-  * Third-party dependecies:
-   * breakpad. Source code [here](https://code.google.com/p/google-breakpad/source/checkout)
-   * googletest. Source code [here](https://github.com/google/googletest). This includes both gtest and gmock frameworks.
-   * Use git clone, git svn clone, or other way to get the source code for these projects into the third_party directory in the root of this repository.
 
-To run the unit tests, one more package is needed. Download the Windows Sysinternals PSTools suite [here](https://technet.microsoft.com/en-us/sysinternals/bb897553) and save psexec.exe somewhere. Then, set an environment variable named OMAHA_PSEXEC_DIR to the directory containing psexec.exe.
+## With installers
+<table>
+
+<tr>
+<th>Product</th>
+<th>Description</th>
+<th>Download link</th>
+<th>Additional instruction</th>
+</tr>
+
+<tr>
+<td>Microsoft Visual Studio 2015 Upd 3.</td>
+<td>Exactly Community edition.</td>
+<td><a href="http://download.microsoft.com/download/b/e/d/bedddfc4-55f4-4748-90a8-ffe38a40e89f/vs2015.3.com_enu.iso">Download</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>Windows 10 SDK.</td>
+<td></td>
+<td><a href="https://dev.windows.com/en-us/downloads/windows-10-sdk">Download</a></td>
+<td></td>
+</tr> 
+
+<tr>
+<td>Microsoft .NET Framework 2.0.</td>
+<td></td>
+<td><a href="https://www.microsoft.com/en-us/download/details.aspx?id=19988">Download</a></td>
+<td></td>
+</tr>
+
+<tr>
+<td>WiX Toolkit</td>
+<td>version 3.0 or later</td>
+<td><a href="http://wix.sourceforge.net/">Download</a></td>
+<td></td>
+</tr>
+
+<tr>
+<td>Python 2.4.x</td>
+<td>Exactly Python 2.4.x</td>
+<td><a href="http://www.python.org/download/releases/2.4.4/">Download</a></td>
+<td></td>
+</tr>
+
+<tr>
+<td>pywin32</td>
+<td></td>
+<td><a href="http://sourceforge.net/projects/pywin32/files/pywin32/Build216/pywin32-216.win32-py2.4.exe/download">Download</a></td>
+<td></td>
+</tr>
+
+<tr>
+<td>SCons 1.3.x</td>
+<td>Exactly SCons 1.3.x</td>
+<td><a href="http://sourceforge.net/projects/scons/files/scons/1.3.1/">Download</a></td>
+<td></td>
+</tr>
+
+<tr>
+<td>The GO programming language</td>
+<td></td>
+<td><a href="https://golang.org/dl/">Download</a></td>
+<td></td>
+</tr>
+
+</table>
+
+## Without installers
+
+<table>
+
+<tr>
+<th>Product</th>
+<th>Description</th>
+<th>Download link</th>
+<th>Additional instruction</th>
+</tr>
+
+<tr>
+<td>Omaha. Source code</td>
+<td></td>
+<td><a href="https://github.com/Crystalnix/omaha.git">Git</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>breakpad. Source code</td>
+<td></td>
+<td><a href="https://code.google.com/p/google-breakpad/source/checkout">Git</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>googletest. Source code</td>
+<td></td>
+<td><a href="https://github.com/google/googletest">Git</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>ATL Server headers</td>
+<td>For RegEx support</td>
+<td><a href="http://atlserver.codeplex.com">Download</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>The Windows Template Library (WTL)</td>
+<td></td>
+<td><a href="http://sourceforge.net/projects/wtl/">Download</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>Google Software Construction Toolkit</td>
+<td></td>
+<td><a href="http://code.google.com/p/swtoolkit/">Download</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+<tr>
+<td>PSTools</td>
+<td></td>
+<td><a href="https://technet.microsoft.com/en-us/sysinternals/bb897553">Download</a></td>
+<td><a href="Under-Construction.md">Instruction</a></td>
+</tr>
+
+</table>
 
 # Details #
 
 ## Installation ##
+
+Then, set an environment variable named OMAHA_PSEXEC_DIR to the directory containing psexec.exe.
+
 
  * Install each of the above software packages that comes with an installer.
  * Make sure you add the installed Python directory to your path environment variable.
