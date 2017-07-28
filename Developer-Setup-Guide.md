@@ -24,7 +24,7 @@ The following packages are required to build Omaha:
 <td>Microsoft Visual Studio 2015 Upd 3.</td>
 <td>Exactly Community edition.</td>
 <td><a href="http://download.microsoft.com/download/b/e/d/bedddfc4-55f4-4748-90a8-ffe38a40e89f/vs2015.3.com_enu.iso">Download</a></td>
-<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Visual-Studio-Instruction">Instruction</a></td>
 </tr>
 
 <tr>
