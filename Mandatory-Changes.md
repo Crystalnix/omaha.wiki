@@ -2,7 +2,7 @@
 The following items **MUST** be changed before releasing a fork of Omaha. Preferably, make these changes as soon as you start development:
 
 Example Company name: **"TestCo"**  
-Example full url Omaha server web page: **"https://TestCo.omaha-server.com"**  
+Example full url Omaha server web page: **"https:// TestCo.omaha-server.com"**  
 
 * omaha\main.scons  
 
