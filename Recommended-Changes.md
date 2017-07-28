@@ -1,4 +1,4 @@
-## Recommended Changes
+
 We strongly recommend making these changes before you release:
 
 - Change the names of core executables -- `GoogleUpdate.exe`, `goopdate.dll`, `GoogleCrashHandler.exe`, and so on. (This will require changes to the SCons build scripts, to the names of EXEs in `omaha\base\constants.h`, to WiX MSI fragments, and to several unit tests.)

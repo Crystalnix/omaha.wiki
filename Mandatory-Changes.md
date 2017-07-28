@@ -1,4 +1,4 @@
-## Mandatory Changes
+
 The following items **MUST** be changed before releasing a fork of Omaha. Preferably, make these changes as soon as you start development:
 
 - `omaha\main.scons`  

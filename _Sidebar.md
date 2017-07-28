@@ -37,5 +37,5 @@
 [metainstaller]: https://github.com/Crystalnix/omaha/wiki/Tagged-Metainstallers
 [features]: https://github.com/Crystalnix/omaha/wiki/Features
 [customisation]: https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha
-[Mcustomisation]: https://github.com/Crystalnix/omaha/wiki/Mandatory-customisation
-[Rcustomisation]: https://github.com/Crystalnix/omaha/wiki/Recommended-customisation
+[Mcustomisation]: https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes
+[Rcustomisation]: https://github.com/Crystalnix/omaha/wiki/Recommended-Changes
