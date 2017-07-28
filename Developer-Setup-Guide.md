@@ -24,7 +24,7 @@ The following packages are required to build Omaha:
 <td>Microsoft Visual Studio 2015 Upd 3.</td>
 <td>Exactly Community edition.</td>
 <td><a href="http://download.microsoft.com/download/b/e/d/bedddfc4-55f4-4748-90a8-ffe38a40e89f/vs2015.3.com_enu.iso">Download</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
@@ -93,49 +93,49 @@ The following packages are required to build Omaha:
 <td>Omaha. Source code</td>
 <td></td>
 <td><a href="https://github.com/Crystalnix/omaha.git">Git</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>breakpad. Source code</td>
 <td></td>
 <td><a href="https://code.google.com/p/google-breakpad/source/checkout">Git</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>googletest. Source code</td>
 <td></td>
 <td><a href="https://github.com/google/googletest">Git</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>ATL Server headers</td>
 <td>For RegEx support</td>
 <td><a href="http://atlserver.codeplex.com">Download</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>The Windows Template Library (WTL)</td>
 <td></td>
 <td><a href="http://sourceforge.net/projects/wtl/">Download</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>Google Software Construction Toolkit</td>
 <td></td>
 <td><a href="http://code.google.com/p/swtoolkit/">Download</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 <tr>
 <td>PSTools</td>
 <td></td>
 <td><a href="https://technet.microsoft.com/en-us/sysinternals/bb897553">Download</a></td>
-<td><a href="Under-Construction.md">Instruction</a></td>
+<td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
 </table>
