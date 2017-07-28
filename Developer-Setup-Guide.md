@@ -99,7 +99,7 @@ The following packages are required to build Omaha:
 <tr>
 <td>breakpad. Source code</td>
 <td></td>
-<td><a href="https://code.google.com/p/google-breakpad/source/checkout">Git</a></td>
+<td><a href="https://chromium.googlesource.com/breakpad/breakpad">Git</a></td>
 <td><a href="https://github.com/Crystalnix/omaha/wiki/Under-Construction">Instruction</a></td>
 </tr>
 
