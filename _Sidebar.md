@@ -1,3 +1,5 @@
+<span style="color:red"></span>
+
 [**Overview**][home]
 
 [**Features**][features]
@@ -13,8 +15,8 @@
 [**3 Add Application to Omaha server**][omaha_srv]
 
 [**4 Customising Omaha client**][customisation]
-* [Mandatory][customisation]
-* [Recommeded][customisation]
+* [Mandatory][Mcustomisation]
+* [Recommeded][Rcustomisation]
 
 [**5 Install & Update application via Omaha client**][metainstaller]
 * [Make tagged metainstallers][metainstaller]
@@ -35,3 +37,5 @@
 [metainstaller]: https://github.com/Crystalnix/omaha/wiki/Tagged-Metainstallers
 [features]: https://github.com/Crystalnix/omaha/wiki/Features
 [customisation]: https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha
+[Mcustomisation]: https://github.com/Crystalnix/omaha/wiki/Mandatory-customisation
+[Rcustomisation]: https://github.com/Crystalnix/omaha/wiki/Recommended-customisation
