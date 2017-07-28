@@ -30,7 +30,7 @@
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
 
 [null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
-[overview]: https://github.com/Crystalnix/omaha/wiki/Home
+[overview]: https://github.com/Crystalnix/omaha/wiki/Overview
 [dev_setup_guide]: https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide
 [hammer_opt]: https://github.com/Crystalnix/omaha/wiki/HammerOptions
 [crash]: https://github.com/Crystalnix/omaha/wiki/Crash-reporting
