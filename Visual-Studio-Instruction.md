@@ -8,6 +8,7 @@ You can insert the .ISO on virtual CD/DVD drive.
 # Which components need to be checked?
 Custom installation.  
 Programming Languages - Visual C++ [full].  
+
 Common Tools [full].
 
 # Steps after install.

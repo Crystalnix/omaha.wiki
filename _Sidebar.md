@@ -24,7 +24,7 @@
 * [Update][metainstaller]
 
 [**Troubleshooting**][crash]
-* [Known issues][crash]
+* [Known issues][known_issues]
 * [Crash reporting][crash]
 
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
@@ -39,3 +39,4 @@
 [customisation]: https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha
 [Mcustomisation]: https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes
 [Rcustomisation]: https://github.com/Crystalnix/omaha/wiki/Recommended-Changes
+[known_issues]: https://github.com/Crystalnix/omaha/wiki/Known-issues 

@@ -6,6 +6,8 @@ We are striving to make the code build with the latest Windows toolchain from Mi
 
 #### Currently, the supported toolchain is Visual Studio 2015 Update 3 and Windows SDK 10.0.10586.0.####
 
+VS 2015 require Windows 7 Service Pack 1 or later.
+
 # Required Downloads/Tools #
 
 The following packages are required to build Omaha:
@@ -22,23 +24,9 @@ The following packages are required to build Omaha:
 
 <tr>
 <td>Microsoft Visual Studio 2015 Upd 3.</td>
-<td>Exactly Community edition.</td>
+<td>Community edition is sufficient to build.</td>
 <td><a href="http://download.microsoft.com/download/b/e/d/bedddfc4-55f4-4748-90a8-ffe38a40e89f/vs2015.3.com_enu.iso">Download</a></td>
 <td><a href="https://github.com/Crystalnix/omaha/wiki/Visual-Studio-Instruction">Instruction</a></td>
-</tr>
-
-<tr>
-<td>Windows 10 SDK.</td>
-<td></td>
-<td><a href="https://dev.windows.com/en-us/downloads/windows-10-sdk">Download</a></td>
-<td></td>
-</tr> 
-
-<tr>
-<td>Microsoft .NET Framework 2.0.</td>
-<td></td>
-<td><a href="https://www.microsoft.com/en-us/download/details.aspx?id=19988">Download</a></td>
-<td></td>
 </tr>
 
 <tr>
@@ -144,12 +132,8 @@ The following packages are required to build Omaha:
 
 ## Installation ##
 
-Then, set an environment variable named OMAHA_PSEXEC_DIR to the directory containing psexec.exe.
-
-
  * Install each of the above software packages that comes with an installer.
  * Make sure you add the installed Python directory to your path environment variable.
- * Follow the Software Construction Toolkit [installation instructions](http://code.google.com/p/swtoolkit/wiki/Introduction). Make sure you don't miss the part about setting up the SCONS_DIR environment variable.
  * Get the source code for the packages that don't have an installer.
  * Clone the Omaha repository to a location of your choice. The structure should look similar to:
 ```
@@ -169,7 +153,28 @@ Then, set an environment variable named OMAHA_PSEXEC_DIR to the directory contai
 
 ## Environment Variables ##
 
-Once the tree is in place, a number of environment variables need to be set up in the file ```omaha\\hammer.bat``` to match the local build environment. The sample of ```omaha\\hammer.bat``` is provided as an example and assumes an x64 architecture for the OS.
+Once the tree is in place, a number of environment variables need to be set up in the file `omaha\\hammer.bat` to match the local build environment. The sample of `omaha\\hammer.bat` is provided as an example and assumes an x64 architecture for the OS.
+
+Directory where Python and Go programming language toolchain is installed  
+`set OMAHA_PYTHON_DIR=C:\Python24`  
+`set GOROOT=C:\go`  
+
+Directory where ATL, WTL, SCT is placed  
+`set OMAHA_ATL_SERVER_DIR=c:\atl_server`  
+`set OMAHA_WTL_DIR=c:\wtl`  
+`set SCT_DIR=c:\swtoolkit`  
+`set SCT_DIR=c:\pstools`  
+
+Check these variables  
+`set PATH=%PATH%;%OMAHA_PYTHON_DIR%`  
+`set OMAHA_NET_DIR=%WINDIR%\Microsoft.NET\Framework\v2.0.50727`  
+`set OMAHA_NETFX_TOOLS_DIR=%WindowsSDK_ExecutablePath_x86%`  
+`set OMAHA_WIX_DIR=%ProgramFiles(x86)%\WiX Toolset v3.11`  
+`set OMAHA_PLATFORM_SDK_DIR=%WindowsSdkDir%\`  
+`set OMAHA_WINDOWS_SDK_10_0_VERSION=%WindowsSDKVersion:~0,-1%`  
+`set OMAHA_SIGNTOOL_SDK_DIR=%WindowsSdkDir%\bin\x86`  
+`set PYTHONPATH=%OMAHA_PYTHON_DIR%`  
+`set SCONS_DIR=%OMAHA_PYTHON_DIR%\Lib\site-packages\scons-1.3.1`  
 
 ## Build ##
 
