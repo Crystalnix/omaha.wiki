@@ -6,9 +6,15 @@ You can insert the .ISO on virtual CD/DVD drive.
 [DaemonTools Lite](https://daemon-tools-lite.en.softonic.com/)
 
 # Which components need to be checked?
-Custom installation.  
-Programming Languages - Visual C++ [full].  
+Custom installation:  
+```
+Programming Languages:  
+* Visual C++ [full]
 
-Common Tools [full].
+Windows and Web Development:  
+  Universal Windows App Development Tools:  
+  * Windows 10 SDK (10.0.10586)
 
-# Steps after install.
+Common Tools:
+* Git for Windows
+```
