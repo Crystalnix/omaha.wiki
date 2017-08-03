@@ -7,7 +7,7 @@ Example full url Omaha server web page: **"https:// TestCo.omaha-server.com"**
 * omaha\main.scons  
 
 `_is_google_update_build = False`  
-`_FULL_COMPANY_NAME = 'TestCo inc.'`
+`_FULL_COMPANY_NAME = 'TestCo inc.'`  
 `_SHORT_COMPANY_NAME = 'TestCo'`  
 `_PRODUCT_NAME = 'TestCo_Updater'`  
 `_COMPANY_DOMAIN_BASE = 'TestCo.omaha-server'` see [Omaha-server doc](https://github.com/Crystalnix/omaha-server/wiki)
@@ -17,7 +17,7 @@ Example full url Omaha server web page: **"https:// TestCo.omaha-server.com"**
 * omaha\base\const_object_names.h  
 
 `kGlobalPrefix = _T("Global\\TestCo")`  
-  Set new uppercase GUIDs for:  
+  Set new **uppercase** GUIDs for:  
 `kSetupMutex`  
 `kShutdownEvent`  
 `kCoreSingleInstance`  
@@ -35,17 +35,6 @@ Example full url Omaha server web page: **"https:// TestCo.omaha-server.com"**
 `kOptUserIdLock`  
 
 ---
-* omaha\base\const_goopdate.h  
-
-For every "omaha" replace to "TestCo"  
-`kRegValueServiceName`  
-`kRegValueMediumServiceName`  
-`kRegValueTaskNameC`  
-`kRegValueTaskNameUA`  
-`kServicePrefix`  
-`kMediumServicePrefix`  
-
----
 * omaha\base\const_addresses.h  
 
 `const TCHAR* const kUrlPing =
@@ -59,16 +48,28 @@ For every "omaha" replace to "TestCo"
 `const TCHAR* const kUrlUsageStatsReport =
     _T("https://") COMPANY_DOMAIN _T("/tbproxy/usagestats");`  
 
+
+---
+* omaha\common\const_goopdate.h  
+
+For every "omaha..." replace to "TestCo..."  
+`kRegValueServiceName`  
+`kRegValueMediumServiceName`  
+`kRegValueTaskNameC`  
+`kRegValueTaskNameUA`  
+`kServicePrefix`  
+`kMediumServicePrefix`  
+
 ---
 * omaha\goopdate\omaha3_idl.idl  
 
-Generate new lowercase GUIDs for every interface and coclass.  
+Generate new **lowercase** GUIDs for every interface and coclass.  
 For every `uuid(...)` **except** `uuid(___AUTO_GENERATED_GUID___)` 
 
 ---
 * omaha\plugins\update\activex\update_control_idl.idl` 
 
-Generate new lowercase GUIDs for every interface and coclass.
+Generate new **lowercase** GUIDs for every interface and coclass.
 
 ---
 * omaha\goopdate\resources\goopdate_dll\*.rc
