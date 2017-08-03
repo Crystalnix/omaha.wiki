@@ -4,7 +4,7 @@
 
 [**Features**][features]
 
-[**1 Build Omaha client**][dev_setup_guide]
+[**1 Build Omaha client**][build_omaha]
 * [Prepare environment][dev_setup_guide]
 * [Hammer options][hammer_opt]
 
@@ -31,6 +31,7 @@
 
 [null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
 [home]: https://github.com/Crystalnix/omaha/wiki/Home
+[build_omaha]: https://github.com/Crystalnix/omaha/wiki/Build-Omaha
 [dev_setup_guide]: https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide
 [hammer_opt]: https://github.com/Crystalnix/omaha/wiki/HammerOptions
 [crash]: https://github.com/Crystalnix/omaha/wiki/Crash-reporting
