@@ -160,7 +160,8 @@ Directory where ATL, WTL, SCT is placed
 `set SCT_DIR=c:\swtoolkit`  
 `set SCT_DIR=c:\pstools`  
 
-Check these variables  
+and  
+`set OMAHA_TEST_BUILD_SYSTEM=1`  
 `set PATH=%PATH%;%OMAHA_PYTHON_DIR%`  
 `set OMAHA_NET_DIR=%WINDIR%\Microsoft.NET\Framework\v2.0.50727`  
 `set OMAHA_NETFX_TOOLS_DIR=%WindowsSDK_ExecutablePath_x86%`  
@@ -170,7 +171,6 @@ Check these variables
 `set OMAHA_SIGNTOOL_SDK_DIR=%WindowsSdkDir%\bin\x86`  
 `set PYTHONPATH=%OMAHA_PYTHON_DIR%`  
 `set SCONS_DIR=%OMAHA_PYTHON_DIR%\Lib\site-packages\scons-1.3.1`  
-
 ## Build ##
 
 Once the above setup is complete:
