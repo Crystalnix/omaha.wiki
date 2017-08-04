@@ -9,3 +9,8 @@ In order to use Omaha for your application or organization, you must customize t
 The version number stored in all outputs is set in the file `omaha\VERSION`. Omaha has some functionality in it from Google Update related to bug workarounds when upgrading from prior versions, so don't set the `VERSION` to any lower than `1.3.23.0`.
 
 When releasing your fork of Omaha, we recommend starting the version at `1.3.25.0`. Remember to bump the version up whenever releasing an updated version.
+
+## Customizing
+
+* [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
+* [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
