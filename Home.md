@@ -6,9 +6,3 @@ Omaha is the open-source version of Google Update, a program to install requeste
 
 Most of the docs can be found on the [Google's Omaha project wiki](https://github.com/google/omaha/tree/master/doc).
 
-However, [here](Developer-Setup-Guide) is more precise build instructions for this fork of Omaha.
-
-Also, here is some important notes about 
-[client customization prozess](Customizing-Omaha), 
-[tagged metainstallers](Tagged-Metainstallers) and 
-[application registration](Application-registration) with Omaha.
