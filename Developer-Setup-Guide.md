@@ -69,56 +69,48 @@ The following packages are required to build Omaha:
 <th>Product</th>
 <th>Description</th>
 <th>Download link</th>
-<th>Additional instruction</th>
 </tr>
 
 <tr>
 <td>Omaha. Source code</td>
 <td></td>
 <td><a href="https://github.com/Crystalnix/omaha.git">Git</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>breakpad. Source code</td>
 <td></td>
 <td><a href="https://chromium.googlesource.com/breakpad/breakpad">Git</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>googletest. Source code</td>
 <td></td>
 <td><a href="https://github.com/google/googletest">Git</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>ATL Server headers</td>
 <td>For RegEx support</td>
 <td><a href="http://atlserver.codeplex.com">Download</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>The Windows Template Library (WTL)</td>
 <td></td>
 <td><a href="http://sourceforge.net/projects/wtl/">Download</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>Google Software Construction Toolkit</td>
 <td></td>
 <td><a href="http://code.google.com/p/swtoolkit/">Download</a></td>
-<td></td>
 </tr>
 
 <tr>
 <td>PSTools</td>
 <td></td>
 <td><a href="https://technet.microsoft.com/en-us/sysinternals/bb897553">Download</a></td>
-<td></td>
 </tr>
 
 </table>
