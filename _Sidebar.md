@@ -8,15 +8,15 @@
 * [Prepare environment][dev_setup_guide]
 * [Hammer options][hammer_opt]
 
-[**2 Prepare Application setup**][null]
+[**2 Customizing Omaha client**][customisation]
+* [Mandatory][Mcustomisation]
+* [Recommeded][Rcustomisation]
+
+[**3 Prepare Application setup**][null]
 * [Common application setup][null]
 * [ClickOnce application setup][null]
 
 [**3 Add Application to Omaha server**][omaha_srv]
-
-[**4 Customizing Omaha client**][customisation]
-* [Mandatory][Mcustomisation]
-* [Recommeded][Rcustomisation]
 
 [**5 Install & Update application via Omaha client**][metainstaller]
 * [Make tagged metainstallers][metainstaller]
