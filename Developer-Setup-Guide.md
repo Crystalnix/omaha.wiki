@@ -128,7 +128,7 @@ The following packages are required to build Omaha:
 ## Installation ##
 
  * Install each of the above software packages that comes with an installer.
- * Make sure you add the installed Python directory to your path environment variable.
+ * Make sure you add the installed Python directory to your `PATH` environment variable.
  * Get the source code for the packages that don't have an installer.
  * Clone the Omaha repository to a location of your choice. The structure should look similar to:
 ```
