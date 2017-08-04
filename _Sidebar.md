@@ -5,27 +5,16 @@
 [**Features**][features]
 
 [**1 Build Omaha client**][build_omaha]
-* [Prepare environment][dev_setup_guide]
-* [Hammer options][hammer_opt]
 
 [**2 Customizing Omaha client**][customisation]
-* [Mandatory][Mcustomisation]
-* [Recommeded][Rcustomisation]
 
 [**3 Prepare Application setup**][null]
-* [Common application setup][null]
-* [ClickOnce application setup][null]
 
-[**3 Add Application to Omaha server**][omaha_srv]
+[**4 Add Application to Omaha server**][omaha_srv]
 
 [**5 Install & Update application via Omaha client**][metainstaller]
-* [Make tagged metainstallers][metainstaller]
-* [Install][metainstaller]
-* [Update][metainstaller]
 
 [**Troubleshooting**][crash]
-* [Known issues][known_issues]
-* [Crash reporting][crash]
 
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
 
