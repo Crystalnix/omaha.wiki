@@ -8,7 +8,7 @@
 
 [**2 Customizing Omaha client**][customisation]
 
-[**3 Prepare Application setup**][null]
+[**3 Prepare Application setup**][installers]
 
 [**4 Add Application to Omaha server**][omaha_srv]
 
@@ -20,6 +20,8 @@
 
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
 
+[installers]:
+https://github.com/Crystalnix/omaha/wiki/Application-Installers
 [null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
 [home]: https://github.com/Crystalnix/omaha/wiki/Home
 [build_omaha]: https://github.com/Crystalnix/omaha/wiki/Build-Omaha
