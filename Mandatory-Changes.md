@@ -38,6 +38,8 @@ Example full url Omaha server web page: **"https://TestCo.omaha-server.com"**
 
 `const TCHAR* const kUrlPing =
     _T("https://") COMPANY_DOMAIN _T("/service/update2");`  
+`const TCHAR* const kUrlUpdateCheck =
+    _T("https://") COMPANY_DOMAIN _T("/service/update2");`  
 `const TCHAR* const kUrlCrashReport =
     _T("https://") COMPANY_DOMAIN _T("/cr/report");`  
 `const TCHAR* const kUrlMoreInfo =

@@ -14,6 +14,8 @@
 
 [**5 Install & Update application via Omaha client**][metainstaller]
 
+[**6 Interaction with Omaha client**][omahaapi]
+
 [**Troubleshooting**][crash]
 
 [omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
@@ -27,3 +29,4 @@
 [features]: https://github.com/Crystalnix/omaha/wiki/Features
 [customisation]: https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha
 [known_issues]: https://github.com/Crystalnix/omaha/wiki/Known-issues 
+[omahaapi]:https://github.com/Crystalnix/omaha/wiki/Omaha-API 
