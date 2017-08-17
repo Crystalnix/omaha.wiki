@@ -1,7 +1,7 @@
 Integration with auto update Omaha is independent of programming language.  
 Any project can auto update even text files. All that you need is make a correct installer.
 
-# 3 mandatory requirement for update application:  
+# 3 requirement for update application:  
 1) You need to create the registry key:
 
   * perMachine installation:  
