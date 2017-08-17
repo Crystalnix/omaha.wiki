@@ -15,7 +15,7 @@ Any project can auto update even text files. All that you need is make a correct
   **value:** `<Version (ex 0.0.0.0)>`
 
 2) You need to use `silent` installers.  
-InnoSetup example shows you what be if you use installers with GUI.
+InnoSetup example shows you what will happen if you will use installers with GUI.
 
 3) You need to stop application before you can update it because installers can't replace files which are executed.
 
