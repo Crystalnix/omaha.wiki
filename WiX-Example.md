@@ -1,4 +1,4 @@
-[Wix HomePage](http://wixtoolset.org/)
+[Wix HomePage](http://wixtoolset.org/)  
 Use Tools->Extensions and Updates... for find and install:  
 1) Wax (Wix visual Editor) 
 2) Wix Toolset Visual Studio 2015 Extension
