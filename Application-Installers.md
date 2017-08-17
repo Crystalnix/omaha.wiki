@@ -23,4 +23,4 @@ InnoSetup example shows you what will happen if you will use installers with GUI
 
 * [InnoSetup](https://github.com/Crystalnix/omaha/wiki/InnoSetup-Example)
 * [NSIS](https://github.com/Crystalnix/omaha/wiki/NSIS-Example)
-* [WiX Toolset](https://github.com/Crystalnix/omaha/wiki/WiX-Example)
+* [Wix Toolset](https://github.com/Crystalnix/omaha/wiki/Wix-Example)
