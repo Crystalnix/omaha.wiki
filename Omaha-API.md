@@ -1,5 +1,7 @@
-How can your application interact with Omaha client?  
-It's easy.  
+
+Remember if you have got a correct installer for your application, then the application can update automatically via Omaha client, without any additional settings.  
+However, if your application needs to interact with Omaha client try these simple decisions.  
+
 Your application must realize some features for check and update:  
 
 1) Execute new process inside the application.  
@@ -8,17 +10,22 @@ Your application must realize some features for check and update:
 
 2) Read registry keys values.
 
-* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Your company name>\Update\Clients\{<Application GUID>`  
+* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\Clients\{<App GUID>}`  
   ```
   name
   pv
   ```
-* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\TestCo\Update\ClientState\{1D99C42C-F620-4853-B2DE-ED5EB7D18C10}\CurrentState`
+* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\ClientState\{<App GUID>}\CurrentState`
   ```
   DownloadProgressPercent
   DownloadTimeRemainingMs
   ...
   StateValue
+  ```
+3) Write registry keys values.
+* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update`
+  ```
+  LastChecked = 0 for update check.
   ```
 
 [Some applications examples](https://github.com/Crystalnix/appdater-examples)
