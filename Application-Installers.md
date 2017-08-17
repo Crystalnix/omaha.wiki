@@ -1,28 +1,26 @@
 Integration with auto update Omaha is independent of programming language.  
 Any project can auto update even text files. All that you need is make a correct installer.
 
-# Mandatory requirement for update application:  
-* you need to create the registry key:
+# 3 mandatory requirement for update application:  
+1) You need to create the registry key:
 
-  ## perMachine installation:  
+  * perMachine installation:  
   **path:**  `HKLM\Software\<Company>\Update\Clients\<App GUID>`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-  ---
-
-  ## perUser installation:  
+  * perUser installation:  
   **path:**  `HKCU\Software\<Company>\Update\Clients\<App GUID>`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-  ---
+2) You need to use `silent` installers.  
+InnoSetup example shows you what be if you use installers with GUI.
 
-  ## Some examples:
-  Let's see how to create installation for simple text file.  
-  **Text file:**`"Test_text.txt"`  
-  **Text content:**`"Version 1.0.0.0"`
+3) You need to stop application before you can update it because installers can't replace files which are executed.
 
-  * [InnoSetup](https://github.com/Crystalnix/omaha/wiki/InnoSetup-Example)
-  * [NSIS](https://github.com/Crystalnix/omaha/wiki/NSIS-Example)
-  * [WiX Toolset](https://github.com/Crystalnix/omaha/wiki/WiX-Example)
+## Some examples:
+
+* [InnoSetup](https://github.com/Crystalnix/omaha/wiki/InnoSetup-Example)
+* [NSIS](https://github.com/Crystalnix/omaha/wiki/NSIS-Example)
+* [WiX Toolset](https://github.com/Crystalnix/omaha/wiki/WiX-Example)
