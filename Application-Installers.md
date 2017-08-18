@@ -29,6 +29,9 @@ Also in this git repository, you can check out sources for this application.
 ![img3](https://github.com/Crystalnix/appdater-examples/blob/master/TestAppWPF/Screenshots/Update_3.PNG) 
 ![img4](https://github.com/Crystalnix/appdater-examples/blob/master/TestAppWPF/Screenshots/Update_4.PNG)
 
-* [InnoSetup](https://github.com/Crystalnix/omaha/wiki/InnoSetup-Example)
-* [NSIS](https://github.com/Crystalnix/omaha/wiki/NSIS-Example)
-* [Wix Toolset](https://github.com/Crystalnix/omaha/wiki/Wix-Example)
+* [InnoSetup HomePage](http://www.jrsoftware.org/isinfo.php)  
+[InnoSetup Simple Example](Under-Construction)
+* [NSIS HomePage](http://nsis.sourceforge.net/Main_Page)    
+[NSIS Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp.nsi)
+* [Wix HomePage](http://wixtoolset.org/)  
+[Wix Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestAppWPF_WiX/Product.wxs)
