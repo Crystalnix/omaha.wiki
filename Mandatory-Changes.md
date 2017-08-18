@@ -9,7 +9,7 @@ Example full URL Omaha server web page: **"http://crystalnix.appdater.io"**
 `_is_google_update_build = False`  
 `_FULL_COMPANY_NAME = 'Crystalnix Ltd.'`  
 `_SHORT_COMPANY_NAME = 'Crystalnix'`  
-`_COMPANY_DOMAIN_BASE = 'crystalnix.appdater'` 
+`_COMPANY_DOMAIN_BASE = 'crystalnix.appdater'`  
 `_COMPANY_DOMAIN = _COMPANY_DOMAIN_BASE + '.io'`  
 
 ---
