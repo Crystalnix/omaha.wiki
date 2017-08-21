@@ -36,7 +36,8 @@ Also in this git repository, you can check out sources for this application.
 * [InnoSetup HomePage](http://www.jrsoftware.org/isinfo.php)  
 [InnoSetup Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp_inno.iss)
 
->Remember for Omaha update you need to run this setup with '/verysilent' argument
+>Remember for Omaha update you need to run this setup with '/verysilent /SP-' argument
 You can set argument for setup in admin panel Omaha server.  
 see   
 https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions
+http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline
