@@ -39,5 +39,5 @@ Also in this git repository, you can check out sources for this application.
 >Remember for Omaha update you need to run this setup with '/verysilent /SP-' argument
 You can set argument for setup in admin panel Omaha server.  
 see   
-https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions
+https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions  
 http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline
