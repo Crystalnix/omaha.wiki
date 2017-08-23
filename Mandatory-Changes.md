@@ -88,8 +88,6 @@ Try it against our server after the build.
 
 ## Testing Omaha Against Crystalnix Omaha Server ##
 
-By default, the public version of Omaha continues to point to google.com for downloads and update checks.  You can test the operation of an unmodified client by attempting to download and install a Google product, using your build of Omaha against the official Google Update servers.  For example:
-
 * Test Application (run as admin):  
 `GoogleUpdate.exe /install "appguid={5A7490AC-F314-4BD3-9591-7B6E9CEA5560}&needsadmin=True"`
 
