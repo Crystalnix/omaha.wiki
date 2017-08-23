@@ -19,7 +19,8 @@ also see [Application registration](https://github.com/Crystalnix/omaha/wiki/App
 2) You need to use `silent` installers.  
 InnoSetup example shows you how to use installers with GUI.
 
-3) You need to stop application before you can update it because installers can't replace files which are executed.
+3) You need to stop application before you can update it because installers can't replace files which are executed.  
+>Msi installer can replace executing application.
 
 ## Some examples:
 
