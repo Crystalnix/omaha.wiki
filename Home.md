@@ -6,5 +6,6 @@ Omaha is the open-source version of Google Update, a program to install requeste
 
 * Remember the Omaha client is only for Windows.
 
+Visit our [wiki](https://github.com/Crystalnix/omaha/wiki)  
 Most of the docs can be found on the [Google's Omaha project wiki](https://github.com/google/omaha/tree/master/doc).
 
