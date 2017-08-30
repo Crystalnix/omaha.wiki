@@ -1,34 +1,30 @@
 <span style="color:red"></span>
 
-[**Home**][home]
+[**Home**](https://github.com/Crystalnix/omaha/wiki/Home)
 
-[**Features**][features]
+[**Features**](https://github.com/Crystalnix/omaha/wiki/Features)
 
-[**1 Build Omaha client**][build_omaha]
+[**1 Build Omaha client**](https://github.com/Crystalnix/omaha/wiki/Build-Omaha)
+* [Manual build](https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide)
+* [Semi automatic build](https://github.com/Crystalnix/omaha/wiki/Semi-automatic-build)
+* [Visual Studio 2015 installation](https://github.com/Crystalnix/omaha/wiki/Visual-Studio-Instruction)
+* [Hammer options](https://github.com/google/omaha/blob/master/doc/HammerOptions.md)
 
-[**2 Customizing Omaha client**][customisation]
+[**2 Customizing Omaha client**](https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha)
+* [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
+* [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
 
-[**3 Prepare Application setup**][installers]
+[**3 Prepare Application setup**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
+* [Application installers](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
+* [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration)
 
-[**4 Add Application to Omaha server**][omaha_srv]
+[**4 Add Application to Omaha server**](https://github.com/Crystalnix/omaha-server/wiki)
 
-[**5 Install & Update application via Omaha client**][metainstaller]
+[**5 Install & Update application via Omaha client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
 
-[**6 Interaction with Omaha client**][omahaapi]
+[**6 Interaction with Omaha client**](https://github.com/Crystalnix/omaha/wiki/Omaha-API)
+* [Applications examples](https://github.com/Crystalnix/appdater-examples)
 
-[**Troubleshooting**][crash]
+[**Troubleshooting**](https://github.com/Crystalnix/omaha/wiki/Known-issues)
 
-[omaha_srv]: https://github.com/Crystalnix/omaha-server/wiki
 
-[installers]:
-https://github.com/Crystalnix/omaha/wiki/Application-Installers
-[null]: https://github.com/Crystalnix/omaha/wiki/Under-Construction
-[home]: https://github.com/Crystalnix/omaha/wiki/Home
-[build_omaha]: https://github.com/Crystalnix/omaha/wiki/Build-Omaha
-[hammer_opt]: https://github.com/Crystalnix/omaha/wiki/HammerOptions
-[crash]: https://github.com/Crystalnix/omaha/wiki/Crash-reporting
-[metainstaller]: https://github.com/Crystalnix/omaha/wiki/Tagged-Metainstallers
-[features]: https://github.com/Crystalnix/omaha/wiki/Features
-[customisation]: https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha
-[known_issues]: https://github.com/Crystalnix/omaha/wiki/Known-issues 
-[omahaapi]:https://github.com/Crystalnix/omaha/wiki/Omaha-API 
