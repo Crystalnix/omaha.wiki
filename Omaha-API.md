@@ -1,6 +1,6 @@
 
 Remember if you have got a correct installer for your application, then the application can update automatically via Omaha client, without any additional settings.  
-However, if your application needs to interact with Omaha client try these simple decisions.  
+However, if your application needs to interact with Omaha client try these simple examples.  
 
 Your application must realize some features for check and update:  
 
