@@ -15,7 +15,6 @@
 * [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
 
 [**3 Prepare Application setup**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
-* [Application installers](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
 * [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration)
 
 [**4 Add Application to Omaha server**](https://github.com/Crystalnix/omaha-server/wiki)
