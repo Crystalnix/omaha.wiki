@@ -8,7 +8,7 @@
 * [Manual build](https://github.com/Crystalnix/omaha/wiki/Developer-Setup-Guide)
 * [Semi automatic build](https://github.com/Crystalnix/omaha/wiki/Semi-automatic-build)
 * [Visual Studio 2015 installation](https://github.com/Crystalnix/omaha/wiki/Visual-Studio-Instruction)
-* [Hammer options](https://github.com/google/omaha/blob/master/doc/HammerOptions.md)
+* [Hammer options](https://github.com/google/omaha/blob/master/doc/HammerOptions)
 
 [**2 Customizing Omaha client**](https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha)
 * [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
