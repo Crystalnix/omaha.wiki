@@ -54,7 +54,7 @@ Example full URL Omaha server web page: **"http://crystalnix.appdater.io"**
 ---
 * omaha\common\const_goopdate.h  
 
-For every "omaha..." replace to "TestCo..."  
+For every "omaha..." replace to "Crystalnix..."  
 `kRegValueServiceName`  
 `kRegValueMediumServiceName`  
 `kRegValueTaskNameC`  
