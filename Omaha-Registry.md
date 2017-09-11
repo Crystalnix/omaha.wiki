@@ -8,24 +8,26 @@ Your application must realize some features for check and update:
 * For check and update you can call:  
    `GoogleUpdate.exe /machine /ua /installsource ondemand`
 
-2) Read registry keys values.
-
-* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\Clients\{<App GUID>}`  
+2) Read registry keys values:
+* current installed version  
+`HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\Clients\{<App GUID>}`  
   ```
   name
   pv
   ```
-* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\ClientState\{<App GUID>}\CurrentState`
+* application current state  
+`HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\ClientState\{<App GUID>}\CurrentState`
   ```
   DownloadProgressPercent
   DownloadTimeRemainingMs
   ...
   StateValue
   ```
-3) Write registry keys values.
-* `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update`
+3) Write registry keys values:
+* for check and update process start  
+`HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update`
   ```
-  LastChecked = 0 for update check.
+  LastChecked = 0
   ```
 
 [Some applications examples](https://github.com/Crystalnix/appdater-examples)

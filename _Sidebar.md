@@ -21,7 +21,9 @@
 
 [**5 Install & Update application via Omaha client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
 
-[**6 Interaction with Omaha client**](https://github.com/Crystalnix/omaha/wiki/Omaha-API)
+[**6 Interaction with Omaha client**](https://github.com/Crystalnix/omaha/wiki/Omaha-Interaction)
+* [Omaha's Registry keys](https://github.com/Crystalnix/omaha/wiki/Omaha-Registry)
+* [Omaha's COM interface](https://github.com/Crystalnix/omaha/wiki/Omaha-COM-interface)
 * [Applications examples](https://github.com/Crystalnix/appdater-examples)
 
 [**Troubleshooting**](https://github.com/Crystalnix/omaha/wiki/Known-issues)
