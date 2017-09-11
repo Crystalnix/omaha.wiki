@@ -22,7 +22,7 @@ See https://msdn.microsoft.com/en-us/library/aa645736(v=vs.71).aspx#vcwlkcominte
 
 For help, you can see [TestAppWPF](https://github.com/Crystalnix/appdater-examples/tree/master/TestAppWPF) in examples.
 [Some applications examples](https://github.com/Crystalnix/appdater-examples)
->Attention!!!
+>Attention!!!  
 In TestAppWPF example you can find omaha_idls\GoogleUpdate3Lib.dll, but you mustn't use this one because if you use this one you need to use same GUIDs also. This GoogleUpdate3Lib.dll use only for an errorless build. You need to use your own GoogleUpdate3Lib.dll with your own GUIDs. 
 Also in TestAppWPF example, you can see `public enum currentState`.  
 If you want to use that you need to add `enum CurrentState;` in `omaha\goopdate\omaha3_idl.idl` and rebuild for new `omaha3_idl.tlb`, then make new `GoogleUpdate3Lib.dll`
