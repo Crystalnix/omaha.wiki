@@ -1,9 +1,6 @@
 
 The following items **MUST** be changed before releasing a fork of Omaha. Preferably, make these changes as soon as you start development:
 
-Example Company name: **"Crystalnix"**  
-Example full URL Omaha server web page: **"http://crystalnix.appdater.io"**  
-
 * omaha\main.scons  
 
 `_is_google_update_build = False`  
@@ -91,10 +88,9 @@ Try it against our server after the build.
 * Test Application (run as admin):  
 `GoogleUpdate.exe /install "appguid={5A7490AC-F314-4BD3-9591-7B6E9CEA5560}&needsadmin=True"`
 
-Look for GoogleUpdate.exe in these locations:
+If everything is done right, you will be able to find GoogleUpdate.exe in the following locations:
 ```
 scons-out\opt-win\staging\
 scons-out\dbg-win\staging\
 ```
-
-The Omaha client should contact with Omaha server for a version query, then download and install the product. 
+ 
