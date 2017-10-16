@@ -1,16 +1,4 @@
 
-* [Download]() OmahaEnvironmentSetup.exe.
+* I've created own installer which is aimed to help set up a development environment. You can download it by following this [link](https://s3.amazonaws.com/omaha-tools/OmahaEnvironmentSetup.exe). It installs all tools, downloads the Omaha,  Breakpad, and googletest and sets all variables.  
 
-* Run it.  
-It assists to you to prepare the environment.   
-It installs all tools, get the Omaha,  breakpad, and googletest source code and set all variables.  
-[Read Microsoft Visual Studio 2015 instruction](https://github.com/Crystalnix/omaha/wiki/Visual-Studio-Instruction)  
-**It reboots your system after install**
-
-* In file `build_omaha.bat` **check**  
-  ```
-  :: Directory where Python (python.exe) is installed.  
-  set OMAHA_PYTHON_DIR=C:\Python24
-  ```
-* Run as administrator   
-`build_omaha.bat`
+After installation, you can launch `build_omaha.bat` to build Omaha Client.
