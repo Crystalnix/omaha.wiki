@@ -1,46 +1,30 @@
-Integration with auto update Omaha is independent of programming language.  
-Any project can auto update even text files. All that you need is make a correct installer.
+Omaha client can update any applications and even text files; you just need to create an installer.
 
-# 3 requirement for update application:  
-1) You need to create the registry key:
+# There are 3 requirements for the installer:  
+1) It must to set up one of the following registry keys:
 
-  * perMachine installation:  
+  * if you install an application for a machine:  
   **path:**  `HKLM\Software\{OmahaCompanyName}\Update\Clients\{GUID}`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-  * perUser installation:  
+  * if you install an application for a particular user:  
   **path:**  `HKCU\Software\{OmahaCompanyName}\Update\Clients\{GUID}`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-also see [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration)  
+More information you can find on the [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration) page.
 
-2) You need to use `silent` installers.  
-InnoSetup example shows you how to use installers with GUI.
+2) It must support the `silent` mode.  
 
-3) You need to stop application before you can update it because installers can't replace files which are executed.  
->Msi installer can replace executing application.
+3) You need to stop application before a direct update because in common case it's impossible to replace blocked resources like libraries and opened files.
 
-## Some examples:
 
-You can see screenshots for application example you will have if you check out git repository and compile install project.
-
-Also in this git repository, you can check out sources for this application.
-
-![img1](https://github.com/Crystalnix/appdater-examples/blob/master/TestAppWPF/Screenshots/Update_1.PNG) 
-![img3](https://github.com/Crystalnix/appdater-examples/blob/master/TestAppWPF/Screenshots/Update_3.PNG) 
-![img4](https://github.com/Crystalnix/appdater-examples/blob/master/TestAppWPF/Screenshots/Update_4.PNG)
+## Examples:
 
 * [NSIS HomePage](http://nsis.sourceforge.net/Main_Page)    
 [NSIS Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp.nsi)
-* [Wix HomePage](http://wixtoolset.org/)  
-[Wix Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestAppWPF_WiX/Product.wxs)
 * [InnoSetup HomePage](http://www.jrsoftware.org/isinfo.php)  
-[InnoSetup Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp_inno.iss)
+[InnoSetup Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp_inno.iss)  
+InnoSetup should be run with with '/verysilent /SP-' arguments, you can set this arguments on [Omaha Server](https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions ).
 
->Remember for Omaha update you need to run this setup with '/verysilent /SP-' argument
-You can set argument for setup in admin panel Omaha server.  
-see   
-https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions  
-http://www.jrsoftware.org/ishelp/index.php?topic=setupcmdline
