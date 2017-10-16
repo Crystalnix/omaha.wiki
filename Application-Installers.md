@@ -1,6 +1,6 @@
-Omaha client can update any applications and even text files; you just need to create an installer.
+Omaha client can update any applications and even text files; it just requires a right installer.
 
-# There are 3 requirements for the installer:  
+# There are 3 requirements for such an installer:  
 1) It must to set up one of the following registry keys:
 
   * if you install an application for a machine:  
@@ -17,8 +17,7 @@ More information you can find on the [Application registration](https://github.c
 
 2) It must support the `silent` mode.  
 
-3) You need to stop application before a direct update because in common case it's impossible to replace blocked resources like libraries and opened files.
-
+3) It should stop the application before a direct update because in common case it's impossible to replace blocked resources like libraries and opened files.
 
 ## Examples:
 
