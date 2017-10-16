@@ -19,7 +19,7 @@
 
 [**4. Add an Application on Omaha Server**](https://github.com/Crystalnix/omaha-server/wiki)
 
-[**5. Install & Update an Application via Omaha Client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
+[**5. Metainstaller of Omaha Client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
 
 [**6. Interaction with Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Omaha-Interaction)
 * [Omaha Registry keys](https://github.com/Crystalnix/omaha/wiki/Omaha-Registry)
