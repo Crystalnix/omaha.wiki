@@ -1,4 +1,4 @@
 
-* This fork of Omaha client support our open source omaha server.
-* Fresh Wiki documents.
-* Environment preparation tool for build Omaha client.
+* This fork of Omaha client supports our open-source [Omaha Server](https://github.com/Crystalnix/omaha-server).
+* Updated Wiki documentation.
+* The installer which sets up a development environment for Omaha Client.
