@@ -1,4 +1,4 @@
-Omaha Client writes a status of the update process in registry keys. So you just need to launch the update process and check special keys as noted below. This is the easiest and universal way because you can use it in almost all programming languages even in Batch Script.
+Omaha Client writes a progress of update process in registry keys. So you just need to launch an update process and periodically check special keys as noted below. This approach is the easiest and universal way because you can use it in almost all programming languages even in Batch Script.
 
 1) Execute a new process inside the application.    
    `GoogleUpdate.exe /machine /ua /installsource ondemand`
@@ -10,7 +10,7 @@ Omaha Client writes a status of the update process in registry keys. So you just
   name
   pv
   ```
-* the application update state  
+* the application update progress  
 `HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\<Company>\Update\ClientState\{<App GUID>}\CurrentState`
   ```
   DownloadProgressPercent
