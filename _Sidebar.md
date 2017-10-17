@@ -9,19 +9,18 @@
   * [Visual Studio 2015](https://github.com/Crystalnix/omaha/wiki/How-to-install-Visual-Studio-2015)
   * [Hammer Options](https://github.com/google/omaha/blob/master/doc/HammerOptions.md)
 * [Install Environment and Build](https://github.com/Crystalnix/omaha/wiki/Build-Omaha-Client-in-semi-automatic-mode)
+* [Customization](https://github.com/Crystalnix/omaha/wiki/Customization-of-Omaha-Client)
+  * [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
+  * [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
 
-[**2. Customization**](https://github.com/Crystalnix/omaha/wiki/Customizing-Omaha)
-* [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
-* [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
-
-[**3. Application Installers**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
+[**2. Application Installers**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
 * [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration)
 
-[**4. Add an Application on Omaha Server**](https://github.com/Crystalnix/omaha-server/wiki)
+[**3. Add an Application on Omaha Server**](https://github.com/Crystalnix/omaha-server/wiki)
 
-[**5. Metainstaller of Omaha Client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
+[**4. Metainstaller of Omaha Client**](https://github.com/google/omaha/blob/master/doc/TaggedMetainstallers.md)
 
-[**6. Interaction with Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Omaha-Interaction)
+[**5. Interaction with Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Omaha-Interaction)
 * [Omaha Registry keys](https://github.com/Crystalnix/omaha/wiki/Omaha-Registry)
 * [Omaha COM Interface](https://github.com/Crystalnix/omaha/wiki/Omaha-COM-interface)
 * [Examples](https://github.com/Crystalnix/appdater-examples)
