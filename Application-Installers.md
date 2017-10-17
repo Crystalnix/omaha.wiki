@@ -17,7 +17,7 @@ More information you can find on the [Application registration](https://github.c
 
 2) It must support the `silent` mode.  
 
-3) It should stop the application before a direct update because in common case it's impossible to replace blocked resources like libraries and opened files.
+3) It should stop the application before a direct update because in common case it's impossible to replace locked resources like libraries and opened files.
 
 ## Examples:
 
