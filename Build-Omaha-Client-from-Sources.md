@@ -176,8 +176,8 @@ When everything is ready for a build, you can compile own version of Omaha Clien
  * Open a Command Prompt as an administrator.
  * Move to the 'omaha' directory, e.g. `C:\src\omahaopensource\omaha\omaha>`
  * Run the vsvars.bat file corresponding to the Visual C++ instance that you want to use. In our case, it's `%ProgramFiles(x86)%\Microsoft Visual Studio 14.0\VC\vcvarsall.bat`. This step sets up the environment variables which the build scripts use.
- * Launch the `hammer` script to build Omaha! (Note: More advanced build options can be found in [HammerOptions](https://github.com/google/omaha/blob/master/doc/HammerOptions.md).  In particular, if you are building on a multi-core or multi-processor, consider passing the -j# flag to Hammer to enable parallel compilation.)
- * To build all targets in all modes, type `hammer --all --mode=all`. This builds both [`debug and opt versions`](https://github.com/google/omaha/blob/master/doc/HammerOptions.md) of the binaries, including all unit tests, and standalone installers.
+ * Launch the `hammer` script to build Omaha! (Note: More advanced build options can be found in [HammerOptions](https://github.com/Crystalnix/omaha/wiki/Hammer-Options).  In particular, if you are building on a multi-core or multi-processor, consider passing the -j# flag to Hammer to enable parallel compilation.)
+ * To build all targets in all modes, type `hammer --all --mode=all`. This builds both [`debug and opt versions`](https://github.com/Crystalnix/omaha/wiki/Hammer-Options) of the binaries, including all unit tests, and standalone installers.
 
 Hammer should build Omaha, and then you can run a very limited set of unit tests, which must pass in order to complete the build.
 
