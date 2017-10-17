@@ -19,4 +19,4 @@ Omaha Client writes a progress of update process in registry keys. So you just n
   StateValue
   ```
 
-[Some applications examples](https://github.com/Crystalnix/appdater-examples)
+You can find some examples by following this [link](https://github.com/Crystalnix/appdater-examples)
