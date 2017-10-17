@@ -115,13 +115,15 @@ You need to download and install the following tools and libraries:
 
 </table>
 
-# Setup development environment
+# Setup a new development environment
 
 ## Installation ##
 
  * You should install all tools listed above.
  * Please, make sure that the Python directory is added to the `PATH` environment variable.
- * Clone the Omaha repository and other libraries. You should get the following folder structure:
+ * Clone the [Crystalnix Omaha](https://github.com/Crystalnix/omaha) repository and other libraries.
+ 
+Finally, you should get the following folder structure:
 ```
       D:\src\omahaopensource\omaha>ls -l
       total 16
@@ -140,7 +142,7 @@ You need to download and install the following tools and libraries:
 
 ## Environment Variables ##
 
-All environment variables are placed in the `omaha\\hammer.bat` file. Initially, it's set up for the x64 architecture. Please, make sure that all paths and variables are set properly:
+All environment variables are placed in the `omaha\\hammer.bat` file. Initially, it's set up for the x64 architecture and, in common case, you shouldn't change anything. Anyway, we would recommend making sure that all paths and variables are set properly:
 
 Python and Go programming language toolchains 
 `set OMAHA_PYTHON_DIR=C:\Python24`  
@@ -164,9 +166,14 @@ and the others
 `set PYTHONPATH=%OMAHA_PYTHON_DIR%`  
 `set SCONS_DIR=%OMAHA_PYTHON_DIR%\Lib\site-packages\scons-1.3.1`  
 
+## Customization ##
+Due to the fact that Omaha builds "Google Update" which communicates with Google's update servers, you should customize Omaha Client. Please, see more information about this process in the [Customization](https://github.com/Crystalnix/omaha/wiki/Customization-of-Omaha-Client) section.
+
 ## Build ##
 
- * Open Command prompt as Administrator.
+When everything is ready for a build, you can compile own version of Omaha Client by performing the following actions:
+
+ * Open a Command Prompt as an administrator.
  * Move to the 'omaha' directory, e.g. `C:\src\omahaopensource\omaha\omaha>`
  * Run the vsvars.bat file corresponding to the Visual C++ instance that you want to use. In our case, it's `%ProgramFiles(x86)%\Microsoft Visual Studio 14.0\VC\vcvarsall.bat`. This step sets up the environment variables which the build scripts use.
  * Launch the `hammer` script to build Omaha! (Note: More advanced build options can be found in [HammerOptions](https://github.com/google/omaha/blob/master/doc/HammerOptions.md).  In particular, if you are building on a multi-core or multi-processor, consider passing the -j# flag to Hammer to enable parallel compilation.)
@@ -184,7 +191,7 @@ The Omaha build process includes building an automated unit test suite, based on
 When running unit tests:
 * You must be connected to the Internet for some tests to pass.
 * We recommend running them with administrator privileges, as some tests do not run otherwise.
-* Some tests do not run by default, because they take a long time or are otherwise inconvenient to run all the time. To run these tests, define the `OMAHA_RUN_ALL_TESTS` environment variable. For example, `set OMAHA_RUN_ALL_TESTS=1`.
+* Some tests do not run by default because they take a long time or are otherwise inconvenient to run all the time. To run these tests, define the `OMAHA_RUN_ALL_TESTS` environment variable. For example, `set OMAHA_RUN_ALL_TESTS=1`.
 
 To run the unit test suite, run the following executable after a successful build:
 
