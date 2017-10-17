@@ -11,10 +11,10 @@
   * [Mandatory changes](https://github.com/Crystalnix/omaha/wiki/Mandatory-Changes)
   * [Recommended changes](https://github.com/Crystalnix/omaha/wiki/Recommended-Changes)
 
-[**2. Application Installers**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
+[**2. Create Application Installer**](https://github.com/Crystalnix/omaha/wiki/Application-Installers)
 * [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration)
 
-[**3. Add an Application on Omaha Server**](https://github.com/Crystalnix/omaha-server/wiki)
+[**3. Create Application on Omaha server**](https://github.com/Crystalnix/omaha-server/wiki)
 
 [**4. Metainstaller**](https://github.com/Crystalnix/omaha/wiki/Metainstaller)
 
