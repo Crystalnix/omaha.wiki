@@ -1,6 +1,6 @@
 <span style="color:red"></span>
 
-[**Home**](https://github.com/Crystalnix/omaha/wiki/Home)
+[**Introduction**](https://github.com/Crystalnix/omaha/wiki/Home)
 
 [**1. Build Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Build-Omaha-Client)
 * [Building from Sources](https://github.com/Crystalnix/omaha/wiki/Build-Omaha-Client-from-Sources)
