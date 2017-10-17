@@ -4,11 +4,11 @@ Welcome to the Omaha client wiki.
 
 Omaha client is the open-source version of Google Update, a program to install requested software and keep it up to date. The Google-branded version of Omaha is used to support software patching (both background updating, and on-demand update checks) for Google Chrome, Earth, and a variety of other Google products on Windows.
 
-This is a Crystalnix fork of the official Google Omaha client. The client can be used in conjunction with our [Omaha Server implementation](https://github.com/Crystalnix/omaha-server). This Wiki instruction describes how to get, customize and build own Omaha Client which can be used to update your application.
+This is a Crystalnix fork of the official Google Omaha client. The client can be used in conjunction with our [Omaha Server implementation](https://github.com/Crystalnix/omaha-server).
 
 # Purpose of this manual
 
-This manual guides you through the process of wrapping your Windows application into the Omaha update toolchain. This toolchain consists of several components: 
+This manual guides you through the process of wrapping your Windows application into the Omaha update toolchain in order to avoid implementing your own update functionality. This toolchain consists of several components: 
 
 * Application any Windows application, archive or even a text file that is supposed to be installed and updated on the target machine
 * Omaha client is a C++ client software developed by Google which implements all the install and update logic on the client machine.
