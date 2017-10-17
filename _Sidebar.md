@@ -18,11 +18,10 @@
 
 [**4. Metainstaller**](https://github.com/Crystalnix/omaha/wiki/Metainstaller)
 
-[**5. Interaction with Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Omaha-Interaction)
+[**5. Interaction with Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Advanced-interaction-with-Omaha-client)
 * [Omaha Registry keys](https://github.com/Crystalnix/omaha/wiki/Omaha-Registry)
 * [Omaha COM Interface](https://github.com/Crystalnix/omaha/wiki/Omaha-COM-interface)
 * [Examples](https://github.com/Crystalnix/appdater-examples)
 
 [**Troubleshooting**](https://github.com/Crystalnix/omaha/wiki/Known-issues)
-
 
