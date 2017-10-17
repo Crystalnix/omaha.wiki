@@ -1,6 +1,6 @@
 Omaha client can update any applications and even text files; it just requires a right installer.
 
-# There are 3 requirements for such an installer:  
+## Requirements for the application installer to be used with Omaha client:  
 1) It must to set up one of the following registry keys:
 
   * if you install an application for a machine:  
