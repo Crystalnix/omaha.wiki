@@ -8,7 +8,7 @@ This is a Crystalnix fork of the official Google Omaha client. The client can be
 
 # Components
 
-This manual guides you through the process of wrapping your Windows application into Omaha update toolchain. This  toolchain consists of several components: 
+This manual guides you through the process of wrapping your Windows application into the Omaha update toolchain. This toolchain consists of several components: 
 
 * Application any Windows application, archive or even a text file that is supposed to be installed and updated on the target machine
 * Omaha client is a C++ client software developed by Google which implements all the install and update logic on the client machine.
