@@ -20,4 +20,4 @@ For help, you can see [TestAppWPF](https://github.com/Crystalnix/appdater-exampl
 
 > PLease, draw attention to fact that you mustn't use GoogleUpdate3Lib.dll which you can find in the TestAppWPF example because it contains its own GUIDs.
 In TestAppWPF example you can find omaha_idls\GoogleUpdate3Lib.dll, but you mustn't use this one because if you use this one you need to use same GUIDs also. This GoogleUpdate3Lib.dll use only for an errorless build. 
-TestAppWPF also contains `public enum currentState`. If you need it in your application, you should add `enum CurrentState;` in `omaha\goopdate\omaha3_idl.idl`, rebuild Omaha CLient in order to get a new `omaha3_idl.tlb` and make a new `GoogleUpdate3Lib.dll`.
+TestAppWPF also contains `public enum currentState`. If you need it in your application, you should add `enum CurrentState;` in `omaha\goopdate\omaha3_idl.idl`, rebuild Omaha Client in order to get a new `omaha3_idl.tlb` and make a new `GoogleUpdate3Lib.dll`.
