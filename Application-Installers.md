@@ -25,5 +25,5 @@ Go to [Application registration](https://github.com/Crystalnix/omaha/wiki/Applic
 [NSIS Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp.nsi)
 * [InnoSetup HomePage](http://www.jrsoftware.org/isinfo.php)  
 [InnoSetup Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp_inno.iss)  
-InnoSetup should be run with with '/verysilent /SP-' arguments, you can set this arguments on [Omaha Server](https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-the-Admin-Panel#actions ).
+InnoSetup should be run with with '/verysilent /SP-' arguments, you can set this arguments on [Omaha Server](https://github.com/Crystalnix/omaha-server/wiki/How-to-Use-Omaha-Server-Admin-Panel#actions ).
 
