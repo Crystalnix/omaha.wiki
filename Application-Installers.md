@@ -3,12 +3,12 @@ Omaha client can update any applications and even text files; it just requires a
 ## Requirements for the application installer to be used with Omaha client:  
 1) Set one of the following registry keys:
 
-  * if you install an application for a machine:  
+  * If you install an application for a machine:  
   **path:**  `HKLM\Software\{OmahaCompanyName}\Update\Clients\{GUID}`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-  * if you install an application for a particular user:  
+  * If you install an application for a particular user:  
   **path:**  `HKCU\Software\{OmahaCompanyName}\Update\Clients\{GUID}`  
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
