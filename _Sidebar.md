@@ -2,8 +2,6 @@
 
 [**Home**](https://github.com/Crystalnix/omaha/wiki/Home)
 
-[**Features**](https://github.com/Crystalnix/omaha/wiki/Features)
-
 [**1. Build Omaha Client**](https://github.com/Crystalnix/omaha/wiki/Build-Omaha-Client)
 * [Building from Sources](https://github.com/Crystalnix/omaha/wiki/Build-Omaha-Client-from-Sources)
   * [Visual Studio 2015](https://github.com/Crystalnix/omaha/wiki/How-to-install-Visual-Studio-2015)
