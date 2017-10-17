@@ -13,7 +13,7 @@ Omaha client can update any applications and even text files; it just requires a
   **key:** `pv`  
   **value:** `<Version (ex 0.0.0.0)>`
 
-More information available at [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration) page.
+Go to [Application registration](https://github.com/Crystalnix/omaha/wiki/Application-registration) for more information.
 
 2) It must support the `silent` mode.  
 
