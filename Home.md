@@ -16,4 +16,6 @@ This manual guides you through the process of wrapping your Windows application 
 * **Omaha server** is a scalable update server with an admin panel to manage Applications to be downloaded and installed by Omaha client (installation channels, versions, logs, crash dumps, gradual updates etc are the features supported by the panel).
 * **Metainstaller** is an installer of Omaha client which downloads and installs Installer from Omaha server. Metainstaller is an executable file which is distributed to the end user.
 
+![](https://github.com/google/omaha/blob/master/doc/big-picture.jpg)
+
 More docs can be found on the [Google's Omaha project wiki](https://github.com/google/omaha/tree/master/doc).
