@@ -1,7 +1,7 @@
 Omaha client can update any applications and even text files; it just requires a right installer.
 
 ## Requirements for the application installer to be used with Omaha client:  
-1) It must to set up one of the following registry keys:
+1) Set one of the following registry keys:
 
   * if you install an application for a machine:  
   **path:**  `HKLM\Software\{OmahaCompanyName}\Update\Clients\{GUID}`  
@@ -19,7 +19,7 @@ More information available at [Application registration](https://github.com/Crys
 
 3) It should stop the application before a direct update because in common case it's impossible to replace locked resources like libraries and opened files.
 
-## Examples:
+## Installer Examples:
 
 * [NSIS HomePage](http://nsis.sourceforge.net/Main_Page)    
 [NSIS Simple Example](https://github.com/Crystalnix/appdater-examples/blob/master/InstallersExamples/TestAppWPF/TestApp.nsi)
