@@ -152,7 +152,7 @@ Directories of ATL, WTL, SCT libraries
 `set OMAHA_ATL_SERVER_DIR=c:\atl_server`  
 `set OMAHA_WTL_DIR=c:\wtl`  
 `set SCT_DIR=c:\swtoolkit`  
-`set SCT_DIR=c:\pstools`  
+`set OMAHA_PSEXEC_DIR=%ProgramFiles(x86)%\pstools`  
 
 and the others
 `set OMAHA_TEST_BUILD_SYSTEM=1`  
